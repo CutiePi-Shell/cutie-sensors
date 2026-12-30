@@ -1,0 +1,12 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.2
+Type=Application
+Name=Sensors
+Exec=/usr/bin/cutie-sensors
+TryExec=/usr/bin/cutie-sensors
+Icon=cutie-sensors
+Terminal=false
+StartupNotify=false
+Comment=Interactive 3D visualizer for accelerometer, gyroscope, compass, light, and proximity sensors
+Categories=System;Utility;
